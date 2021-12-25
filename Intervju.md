@@ -23,3 +23,17 @@
    ponuđene usluge budu na jednoj stranici(na njihovim detaljima), kroz koju može korisnik skrollat?
 
  12. Da li imate još neke posebne zahtjeve koje bi aplikacija morala da realizuje?
+
+### Odgovori:
+1. Da.
+2. Početna stranica bi trebala biti log in sa 2 input polja username i password.
+3. Ime, prezime, email, adresu (zbog poste), username i password.
+4. Da, na profilu bi trebala biti lista posiljki sa najjednostvnijim podacima u njoj.
+5. Samo osnovne infromacije.
+6. Da, odgovora mi.
+7. Da.
+8. Da, mora biti na 2 jezika (engleski i bhs).
+9. Ne treba.
+10. Da.
+11. Da, neka sve ponudjene usluge sa detaljima budu na jednoj stranici.
+12. Osim log in pocetne stranice nemam dodatnih zahtjeva.
